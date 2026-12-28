@@ -1,0 +1,78 @@
+extends RefCounted
+
+# CONTRACTS order in dominion.gd. Each quartet: prison, ossuary, sewer, ironworks.
+const NAMES = [
+	"The Bit and Fetters",
+	"Charnel of the Red Cuff",
+	"The Ebbing Scaffold",
+	"The Grist Furnace",
+	"The Pardon Cells",
+	"The Plaited Vault",
+	"The Ferryman's Sluice",
+	"The Dowry Forge",
+	"The Narrow Bodice",
+	"The Alphabet of Bones",
+	"Cradlewash Drain",
+	"The Hunger Foundry",
+	"The Gaol of Empty Gloves",
+	"The Rootbound Charnel",
+	"The Copper Runoff",
+	"Musterbell Works",
+]
+
+const TALES = [
+	"The jailer at Fort Bridle put a bit in my mouth before he shut the iron maiden. My mare knew my whistle. She'd have kicked her stall to bits.",
+	"In the bone vault of Madder Monastery I wrung my son's blood from a red sleeve. The leech queen let me keep what stayed under my nails.",
+	"I knew the masked headsman in the drains of Port Gannet by his limp. I knelt to lace his boot for him, as I had all our married life.",
+	"When Rye End Village starved, the giant cast a millstone in his crucible. We ground our dead with it. I picked a blue bead out of my bread.",
+	"Father brought my pardon down to the cells of Fort Hasp. The jailer slid it through the iron maiden's lips for me to read in the dark.",
+	"Under Limekiln Monastery the leech queen nests in braids among the skulls. I tugged my sister's twice. Our old signal. She tugged once for fear.",
+	"The masked axeman charges a plank a head in the sewers of Port Sallow. I took the last from our boat to buy my wife a place on the dry side.",
+	"I gave the giant beneath Hearth Village two rings for his crucible. He poured a little iron hand. It grips my finger when I pass a cradle.",
+	"The jailer of Fort Thimble had me fit the iron maiden to my sister. I let it out an inch at the waist. She took all night to die.",
+	"In the ossuary of Rushlight Monastery the leech queen taught me to spell Papa. Four little teeth laid on my tongue, one for each letter.",
+	"Below Port Brinewife the masked headsman rocks a cradle with his foot. When the sewer rises he lifts it to his shoulder. I sewed that quilt.",
+	"The giant at Harebell Village lent us his crucible for stew. My lad fell in. All winter I washed his spoon and laid it by the pot.",
+	"Fort Gall paid the jailer by the finger. I pushed my good hand through the bars. He opened the iron maiden and showed me whose glove he wore.",
+	"The leech queen feeds among the bones beneath Pear Monastery. I cut a pear in half for my boy's grave. Both halves had his little crooked teeth.",
+	"In the drains of Port Lastpenny I paid the masked headsman to strike true. He bit the coin, spat it back and turned the axe about.",
+	"The giant cast the bell of Coltsfoot Village with my brother in the crucible. At muster I mouth his name. The bell answers before I can.",
+]
+
+const TITLES = [
+	"Whistler's Snaffle",
+	"Vial of the Last Red Drop",
+	"The Lame Man's Bootlace",
+	"Blue Bead of the Famine",
+	"Writ of Iron Mercy",
+	"The Twice-Knotted Braid",
+	"Tollplank Splinter",
+	"The Infant's Grip",
+	"Seamstress's Inch",
+	"Primer of Milk Teeth",
+	"Saltwife's Quilt Pin",
+	"The Scalded Spoon",
+	"Gauntlet of Arrears",
+	"The Crooked Pip",
+	"Penny of the Blunt Edge",
+	"Clapper of the Absent Levy",
+]
+
+const KEEPER = [
+	"Jailer Orris Bitmouth",
+	"Veldra, Red Leech Queen",
+	"Harl of the Gull Mask",
+	"Gristjaw, the Mill Giant",
+	"Jailer Fenrick the Clerk",
+	"Sarla, Leech Queen of Locks",
+	"The Plank-Masked Headsman",
+	"Brannoc, Giant of the Rings",
+	"Jailer Maud Tightlace",
+	"Leech Queen Oswyn the Tutor",
+	"The Salt-Masked Axeman",
+	"Gulver, the Ladle Giant",
+	"Jailer Holt Fivepence",
+	"Leech Queen Merva Rootmouth",
+	"Dren of the Copper Mask",
+	"Tollund, the Bell Giant",
+]
